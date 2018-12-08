@@ -33,7 +33,7 @@ AC_PREREQ([2.60])
 # synchronized.
 #
 AC_INIT(libXpresent, [1.0.0],
-	[https://bugs.freedesktop.org/enter_bug.cgi?product=xorg], [libXpresent])
+	[https://gitlab.freedesktop.org/xorg/lib/libXpresent/issues], [libXpresent])
 AC_CONFIG_SRCDIR([Makefile.am])
 AC_CONFIG_HEADERS([config.h])
 AC_CONFIG_AUX_DIR([.])
