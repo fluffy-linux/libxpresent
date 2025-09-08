@@ -32,7 +32,7 @@ AC_PREREQ([2.60])
 # that 'revision' number appears in Xpresent.h and has to be manually
 # synchronized.
 #
-AC_INIT(libXpresent, [1.0.1],
+AC_INIT(libXpresent, [1.0.2],
 	[https://gitlab.freedesktop.org/xorg/lib/libxpresent/-/issues],
 	[libXpresent])
 AC_CONFIG_SRCDIR([Makefile.am])

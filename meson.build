@@ -34,7 +34,7 @@
 project(
   'libXpresent',
   'c',
-  version: '1.0.1',
+  version: '1.0.2',
   license: 'MIT AND HPND-sell-variant',
   license_files: 'COPYING',
   meson_version: '>= 1.1.0',
