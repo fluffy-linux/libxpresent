@@ -70,6 +70,7 @@ lib = library(
   dependencies: [dep_xproto, dep_presentproto, dep_xextproto, dep_libx11,
                  dep_libxext, dep_libxfixes, dep_libxrandr],
   version: '1.0.0',
+  darwin_versions: [ '2.0.0', '2.0.0' ],
   install: true,
 )
 
